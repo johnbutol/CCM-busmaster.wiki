@@ -3,8 +3,8 @@ Welcome to the CCM-busmaster wiki!
 <pre><code>
 <b>|------------|</b>        |------------|        |------------|        |------------|        |------------|
 <b>|(1)         |</b>  USB   |(2)         | CANBUS |(3)         | RIBBON |(4)         |  USB   |(5)         |
-<b>|    PC (CCM |</b> -----> | USB TO CAN | -----> |    ICM     | -----> |   TEENSY   | -----> | PI ZERO W  |
-<b>| EMULATION) |</b>        | ADAPTER    |        |            | CABLE  |    3.1     |        |            |
+<b>|    PC (CCM |</b> -----> | USB TO CAN | -----> |    ICM     | -----> |   <a href="https://github.com/johnbutol/ICM-Teensy" title="ICM-Teensy">TEENSY</a>   | -----> | PI ZERO W  |
+<b>| EMULATION) |</b>        | ADAPTER    |        |            | CABLE  |    <a href="https://github.com/johnbutol/ICM-Teensy" title="ICM-Teensy">3.1</a>     |        |            |
 <b>|            |</b>        |            |        |            |        |            |        |            |
 <b>--------------</b>        --------------        --------------        --------------        --------------
 </pre>
